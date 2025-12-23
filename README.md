@@ -74,10 +74,5 @@ This project analyzes sales data to derive actionable business insights. The goa
 
 ---
 
-## Outcome
-This project demonstrates an **end-to-end data analytics workflow**, combining Python, SQL, and Excel to clean, analyze, and visualize data. It’s **resume-ready** and highlights practical skills in **data manipulation, database querying, and dashboard creation**.
-
----
-
 
 
